@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Env files
+.env
+.env.local
+
+# Virtual env
+venv/
+env/
+
+# Editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
+# Build / output
+output/
+
+# Logs
+*.log
